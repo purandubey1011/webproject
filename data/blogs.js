@@ -1,26 +1,26 @@
-blogs = [
+const blogs = [
         {
-            tittle: 'how to started with python',
+            title: 'How to get started with Python',
             slug: 'python-learn',
-            content : 'this is python'
+            content : 'Install Python, open a terminal and run your first print statement. Then learn variables, loops and functions, and build small scripts.'
 
         },
         {
-            tittle: 'how to started with js',
+            title: 'How to get started with JavaScript',
             slug: 'js-learn',
-            content: 'this is js'
+            content: 'Open the browser console and try a few lines. Then learn variables, functions, arrays and how to change a page with the DOM.'
             
         },
         {
-            tittle: 'how to started with django',
+            title: 'How to get started with Django',
             slug: 'python-django-learn',
-            content: 'this is django'
+            content: 'Learn the basics of Python first. Then create a project, add one app, and build a simple page with a model, a view and a template.'
            
         },
         {
-            tittle: 'how to started with css',
+            title: 'How to get started with CSS',
             slug: 'css-learn',
-            content: 'this is css'
+            content: 'Start with selectors, colours and the box model. Then learn flexbox and grid, and rebuild the layout of a page you like.'
            
         },
     ]

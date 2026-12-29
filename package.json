@@ -1,13 +1,12 @@
 {
   "name": "blogexpress",
   "version": "1.0.0",
-  "description": "this is blog i creat during learn express js",
+  "description": "A blog I built while learning Express.js and Handlebars",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js"
   },
-  "author": "puran",
+  "author": "Puran Dubey",
   "license": "ISC",
   "devDependencies": {
     "nodemon": "^2.0.12"
